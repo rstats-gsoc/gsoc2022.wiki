@@ -3,3 +3,4 @@ application-template.org
 Home.org
 R-GSOC-FAQ.org
 table-of-proposed-coding-projects.org
+MENTORS-COPY-THIS-TEMPLATE.md
