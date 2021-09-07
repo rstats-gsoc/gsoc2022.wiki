@@ -14,7 +14,7 @@ Typical Dirichlet process packages require you to use their specified models and
 
 ## Details of your coding project
 
-1. Change the imported package from `mvtnorm` to `mc2d::multinormal`. The mc2d package is vectored, so should be quicker. This requires making sure no functionality is broken after making the change and also benchmarking the difference to ensure there is an increase in performance. Detailed benchmarking could also highlight other areas of potential improvement. 
+1. Try changing the imported package from `mvtnorm` to `mc2d` (function `rmultinormal` provides random normal generation vectorized on mean/covariance parameters, so it may be quicker). This requires making sure no functionality is broken after making the change and also benchmarking the difference to ensure there is an increase in performance (decrease in computation time and/or memory usage). Detailed benchmarking could also highlight other areas of potential improvement. 
 
 The end result will provide: 
 a. Robust benchmarking scripts. 
