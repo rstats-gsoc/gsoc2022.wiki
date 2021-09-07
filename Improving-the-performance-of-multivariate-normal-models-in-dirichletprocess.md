@@ -49,14 +49,19 @@ contacting the mentors above.
 Easy 
 Download the package, fit the normal mixture model to the `faithful` data set. 
 Fit the multivariate normal model on the `iris` or `palmerspenguin` dataset. 
+Plot the resulting distribution for both models. 
 
 Medium
 Generate some random data from a lognormal distribution mixture model. 
-Fit a Dirichlet process type model and draw from the posterior of the final model to simulate new data. 
+Fit a Dirichlet process type model to this simulated data. 
+Sample new data from the posterior of the final model and summarise the 5%/95% quantiles of the simulated data. 
 Explore how the prior distribution on the alpha parameter effects the number of clusters. 
+Plot the alpha parameter chains after using different prior distributions to assess how long the model takes to converge. 
 
 Hard
 Write the `MixingDistribution` objects and methods to implement your own custom mixture model. 
+Fit this new mixture model to some new data (real or simulated) and plot the resulting posterior distribution. 
+Write out the necessary equations underlying the mixture distribution to be included in the vignette.
 
 ## Solutions of tests
 
