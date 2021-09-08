@@ -7,10 +7,11 @@ This limits how the package can be used and restricts its overall adoption. By i
 
 Dean Markwick wrote this package as part of his PhD and it has also received multiple contributions from different authors over the years. It has received some notable citations from [R Koenker](https://projecteuclid.org/journals/statistical-science/volume-34/issue-2/Comment-Minimalist-g-Modeling/10.1214/19-STS706.short) and [Chris Holmes](https://arxiv.org/pdf/2103.15671.pdf).
 
-
 ## Related work
 
 Typical Dirichlet process packages require you to use their specified models and lack the flexibility in constructing custom models. They also use C++ and can be tricky to build upon, requiring more background knowledge. 
+
+The mclust package implements EM algo with diagonal covariance matrices with several kinds of constraints (but only classical model selection, no Dirichlet process prior). M step update rules for constrained models are given in https://hal.inria.fr/inria-00074643 
 
 ## Details of your coding project
 
