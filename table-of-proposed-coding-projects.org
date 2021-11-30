@@ -11,7 +11,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Time-dependent constraints in gfpop]] | Need student   | V Runge, G Romano  | C++              |
 | [[RSQLiteAdmin Visualisation Tools]]                  | Need Student      | Vijay Barve, Thiloshon Nagarajah, Narayani Barve, Marlon Cobos, Divyansh Chawla                                                  | NA                  |
 | [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]] | Need student | Dean Markwick, TD Hocking | ? |
-| [[StochOptim - an R wrapper for stochastic and global optimization tools | [StochOptim]] | Need student | John C. Nash, Hans Werner Borchers, Paulo Cortez | ? |
+| [[StochOptim - R wrapper for stochastic optimization | [StochOptim]] | Need student | John C. Nash, Hans Werner Borchers, Paulo Cortez | ? |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and student interest.  Project ideas where no student
