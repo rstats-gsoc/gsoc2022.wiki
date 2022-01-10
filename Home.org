@@ -23,14 +23,13 @@ See: [[table of proposed coding projects]]
 Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]: 
 | When | What                                                                   |
 |------+------------------------------------------------------------------------|
-| TODO | Mentoring organizations can begin submitting applications to Google    |
-|      | Org app deadline                                                       |
-|      | Student applications due                                               |
-|      | Student slot requests due from Org Admins                              |
-|      | Student Project selections due from Org Admins                         |
-|      | Accepted students/projects announced                                   |
-|      | Community bonding period                                               |
-|      | Student coding period                                                  |
-|      | Phase 1 evals due                                                      |
-|      | Students submit project along with final evaluation of their mentor(s) |
-|      | Mentors submit final evaluations of students                           |
+| Feb 7 | Mentoring organizations can begin submitting applications to Google    |
+| Feb 21| Org app deadline                                                       |
+| Apr 19| Student applications due                                               |
+| May 12| Student slot requests due from Org Admins                              |
+| May 20| Accepted students/projects announced                                   |
+| May 20-June 12     | Community bonding period                                               |
+| June 13-Sept 12 | Student coding period                                                  |
+| July 29| Phase 1 evals due                                                      |
+| Sept 12 | Students submit project along with final evaluation of their mentor(s) |
+| Sept 19| Mentors submit final evaluations of students                           |
