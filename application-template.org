@@ -1,5 +1,5 @@
 
-** Overview for Students
+** Overview for Contributors
 
 Applications that do not contain at least the minimum information in the
 template **will not** get a slot.
@@ -31,15 +31,15 @@ Project short title (30 characters):
 
 URL of project idea page: 
 
-** Bio of Student 
+** Bio of Contributor 
 
 Provide a brief (text) biography, and why you think your background qualifies you for this project.
 
 ** Contact Information 
 
-Student name: 
+Contributor name: 
 
-Student postal address: 
+Contributor postal address: 
 
 Telephone(s): 
 
@@ -49,7 +49,7 @@ Email(s):
 Other communications channels: Skype/Google+, etc. : 
 
 
-** Student affiliation
+** Contributor affiliation
 
 Institution: 
 

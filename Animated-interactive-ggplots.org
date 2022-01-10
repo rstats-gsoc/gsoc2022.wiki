@@ -54,7 +54,7 @@ The goal of this GSOC project is to implement new features for
 animint2 in order to make it possible to do more kinds of interactive
 data visualization, and to more easily maintain the code.
 
-An ideal student project will also plan to write some tests and
+An ideal contributor project will also plan to write some tests and
 documentation (vignette, web page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.com/tdhock/animint/blob/master/NEWS][important items from
 the TODO list]]:
 - Currently, selected items in Animint are shown with a black border
@@ -94,7 +94,7 @@ tests, and documentation.
 
 ** Frequently Asked Questions
 
-*** Does a student need to know both JavaScript and R?
+*** Does a contributor need to know both JavaScript and R?
 
 YES. If you don't know JavaScript then I suggest you read some
 tutorials, e.g. [[https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/JavaScript_basics][Mozilla JavaScript basics]], [[http://www.w3schools.com/js/][W3Schools]], [[http://bl.ocks.org/mbostock][mbostock's
@@ -144,8 +144,8 @@ be selected.
 
 ** Solutions of tests
 
-Students, please post a link to your test results here.
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
+Contributors, please post a link to your test results here.
+- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 
 

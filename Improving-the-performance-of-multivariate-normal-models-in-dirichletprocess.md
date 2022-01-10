@@ -44,7 +44,7 @@ Better performance also helps the environment, reducing the amount of CPU cycles
 
 ## Tests
 
-Students, please do one or more of the following tests before
+Contributors, please do one or more of the following tests before
 contacting the mentors above.
 
 Easy 
@@ -66,6 +66,6 @@ Write out the necessary equations underlying the mixture distribution to be incl
 
 ## Solutions of tests
 
-Students, please post a link to your test results here.
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
+Contributors, please post a link to your test results here.
+- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.

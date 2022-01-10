@@ -109,7 +109,7 @@ Hans Werner Borchers, <hwborchers@gmail.com>
 
 ## Tests
 
-Students, please contact mentors after completing at least some of the tests below.
+Contributors, please contact mentors after completing at least some of the tests below.
 
 All tests should be answered in an Rmarkdown file (part of the test is to see that
 you can do this). All program code should be in R. Comments may be in point form
@@ -117,7 +117,7 @@ you can do this). All program code should be in R. Comments may be in point form
 
 <h3>1. Coding functions</h3> 
 <p>Prepare R code for three of the unconstrained test functions in 
-<a href="http://www-optima.amp.i.kyoto-u.ac.jp/member/student/hedar/Hedar_files/TestGO.htm">GO Test Problems</a> that allow dimension greater than 4</p>
+<a href="http://www-optima.amp.i.kyoto-u.ac.jp/member/contributor/hedar/Hedar_files/TestGO.htm">GO Test Problems</a> that allow dimension greater than 4</p>
 
 <p>Rated: Easy</p>
 
@@ -153,13 +153,13 @@ plot may help you. Do solvers have trouble getting sensible results for this fun
 
 <h2>Solutions of tests</h2>
 
-<h3>Students, please post a link to your test results here.</h3>
+<h3>Contributors, please post a link to your test results here.</h3>
 
-<p>EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
+<p>EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
 
-<p>EXAMPLE STUDENT 2 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
+<p>EXAMPLE CONTRIBUTOR 2 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
 
-<p>EXAMPLE STUDENT 3 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
+<p>EXAMPLE CONTRIBUTOR 3 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
 
 
 <h2>Useful links</h2>

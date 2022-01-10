@@ -91,7 +91,7 @@ Please get in touch after completing at least one of the tests below.
 Do one or several --- doing more hard tests makes you more likely to
 be selected.
 
-NOTE: this is a very difficult GSOC project, and so the ideal student really should do all tests below. If we can't find a student that can do all these tests, we should probably not fund this GSOC project.
+NOTE: this is a very difficult GSOC project, and so the ideal contributor really should do all tests below. If we can't find a contributor that can do all these tests, we should probably not fund this GSOC project.
 
 *Easy:* write an R function =plotModel= which takes a =gfpop::graph=
 as above and draws a matrix of nodes (one row for each state, one
@@ -158,6 +158,6 @@ is the same as =Fpop= (when all changes are non-decreasing).
 
 ** Solutions of tests
 
-Students, please post a link to your test results here.
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
+Contributors, please post a link to your test results here.
+- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
