@@ -1,52 +1,50 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+The United States conducts a decennial census, and that data is used pervasively in academia, industry and government. Although there have been some delays, the 2020 data is finally going to be published this summer. 
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+There are two types of packages for using US census data:
+
+* Prepackaged Data
+  * UScensus
+  * UScensus2010
+
+* API Based
+  * tidycensus
+  * censusapi 
+
+*Limitations*: The prepackaged data packages do not include the 2020 data and are fairly old. There have also been many advances in the R ecosystem, particularly in spatial tooling, that a new package should leverage. On the other hand, API-based packages require account registration, which is undesirable in a teaching context, and network connectivity for incremental data access, which is undesirable in an HPC/cluster computing context. 
+
 
 ## Details of your coding project
 
-What exactly do you want your contributor to code in the 3-month deadline?
-What functions? What do they do? Docs? Tests? Vignettes?
+This project will develop a new family of packages, UScensus2020, that will provide easy access to the demographic data and shape files released by the US census.
+
+The majority of the suite will be packages containing data and shapes at various levels of reporting, such as state, county, tract, and block. The student should ideally automate as much as is practical. These data packages are large, and will be hosted on R-Forge or elsewhere.
+
+The main package will provide helper functions for the data packages and will be submitted to CRAN.  
+
+
+What functions? What do they do? 
+*Docs:* each function should be documented such that the package passes `R CMD check --as-cran`. Each column in underlying data sets should be documented.
+*Tests:* underlying data sets should be validated (eg populations can't be negative)
+*Vignettes:* There should be a vignette that works an example using 2020 data with sufficient detail to run a short workshop. If the mentee is on the academic track, we can also coach them through preparing an article and submitting to an appropriate venue such as JSS. 
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+This project potentially has an extremely broad impact because of the wide spread use of census data. Social scientists and industry will be using it for demographic data, and governments will use it to set policy. 
+
+For example, census data is used in the BISG methodology to audit credit models for fair lending compliance.
 
 ## Mentors
 
-MENTORS: fill in this part. each project needs 2 mentors. One should
-be an expert R programmer with previous package development
-experience, and the other can be a domain expert in some other field
-or application area (optimization, bioinformatics, machine learning,
-data viz, etc). Ideally one of the two mentors should have previous
-experience with GSOC (either as a contributor or mentor). Please provide
-contact info for each mentor, along with qualifications.
+Contributors, please contact mentors below after completing at least one of the tests below.
 
-IMPORTANT: you MUST write "EVALUATING" for one mentor, who will be
-required to do the three evaluations of the contributor during the
-summer. In previous years we have had issues with mentors who do not
-fill in evaluations, and when this happens R project is penalized
-(money is taken away), although contributors are not penalized (contributors
-are passed by default if no mentor eval is submitted). Therefore one
-mentor must take responsibility for doing the evaluations, and you
-must indicate that here, and your contributor must indicate that as well
-in the application. If it is not clear which mentor will be the
-EVALUATING mentor then your project will not be accepted. Example:
+- EVALUATING MENTOR: Zack Almquist <zalmquis@uw.edu> is the author of the `UScensus2010` suite of R packages, and a sociology professor at UW.
+- Neal Fultz <nfultz@ucla.edu> previously mentored for GSoC for the `grpc` R package, the author of `grpc` and other packages, and is the data science lead at UCLA Social Science Computing, the principal of NJNM consulting, and was coorganizer of the Los Angeles R User Group from 2010-2014.
+- Mike Tzen <michael@ccpr.ucla.edu> is Director of Statistics for UCLA California Center for Population Research, and was previously a mathematical statistician at the US Census.
 
-Contributors, please contact mentors below after completing at least one
-of the tests below.
-
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the
-  author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
 
 
 ## Tests
@@ -54,6 +52,7 @@ of the tests below.
 Contributors, please do one or more of the following tests before
 contacting the mentors above.
 
+<!--
 MENTORS: write several tests that potential contributors can do to
 demonstrate their capabilities for this particular project.  Ask some
 hard questions that will give you insight about how the contributors write
@@ -61,16 +60,11 @@ code to solve problems. You'll see that the harder the questions that
 you ask, the easier it will be for you to choose between the contributors
 that apply for your project!  Please modify the suggestions below to
 make them specific for your project.
+-->
 
-- Easy: something that any useR should be able to do, e.g. download
-  some existing package listed in the Related Work, and run it on some
-  example data.
-- Medium: something a bit more complicated. You can encourage contributors
-  to write a script or some functions that show their R coding
-  abilities.
-- Hard: Can the contributor write a package with Rd files, tests, and
-  vignettes? If your package interfaces with non-R code, can the
-  contributor write in that other language?
+- Easy: Choose a city in the USA, and plot an age pyramid for it using the 2010 census data. Compare it with the state's capital.
+- Medium: Create a chloropleth (by county) of the median age for the corresponding state.
+- Hard: Review the source code of UScensus2010 (see eg ROpenSci reviewer guide), and make suggestions for improvement. Optionally, implement those suggestions and PR the repository.
 
 ## Solutions of tests
 
