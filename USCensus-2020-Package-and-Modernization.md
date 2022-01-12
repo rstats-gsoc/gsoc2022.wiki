@@ -25,10 +25,14 @@ The majority of the suite will be packages containing data and shapes at various
 
 The main package will provide helper functions for the data packages and will be submitted to CRAN.  
 
+*Data:* Package a cleansed version of 2020 SF1 at different reporting levels.
 
-What functions? What do they do? 
+*Functions:* Helper functions for retrieving different data packages. Ideally they also are roughly compatible with 2010 data.
+
 *Docs:* each function should be documented such that the package passes `R CMD check --as-cran`. Each column in underlying data sets should be documented.
+
 *Tests:* underlying data sets should be validated (eg populations can't be negative)
+
 *Vignettes:* There should be a vignette that works an example using 2020 data with sufficient detail to run a short workshop. If the mentee is on the academic track, we can also coach them through preparing an article and submitting to an appropriate venue such as JSS. 
 
 ## Expected impact
