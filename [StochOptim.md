@@ -161,6 +161,7 @@ plot may help you. Do solvers have trouble getting sensible results for this fun
 
 <p>EXAMPLE CONTRIBUTOR 3 NAME, LINK TO GITHUB PROFILE, LINK TO TEST RESULTS.</p>
 
+<p>|1| Prahas Ranjan,[<a href="https://github.com/prahasR">Github</a>],[<a href="https://github.com/prahasR/rstats-StochOptim-Tests/blob/master/Tests.md">Link</a>].</p>
 
 <h2>Useful links</h2>
 
