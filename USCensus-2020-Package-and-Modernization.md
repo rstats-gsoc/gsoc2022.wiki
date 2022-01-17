@@ -21,7 +21,7 @@ There are two types of packages for using US census data:
 
 This project will develop a new family of packages, UScensus2020, that will provide easy access to the demographic data and shape files released by the US census.
 
-The majority of the suite will be packages containing data and shapes at various levels of reporting, such as state, county, tract, and block. The student should ideally automate as much as is practical. These data packages are large, and will be hosted on R-Forge or elsewhere.
+The majority of the suite will be packages containing data and shapes at various levels of reporting, such as state, county, tract, and block. The student should ideally automate as much as is practical; if it's possible, it would also be nice to rebuild the 2010 data sets as well using modern libraries (eg `sf`). These data packages can be quite large, and will be hosted on R-Forge or elsewhere.
 
 The main package will provide helper functions for the data packages and will be submitted to CRAN.  
 
