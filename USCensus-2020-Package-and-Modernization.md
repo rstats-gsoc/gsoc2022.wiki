@@ -45,7 +45,7 @@ For example, census data is used in the BISG methodology to audit credit models 
 
 Contributors, please contact mentors below after completing at least one of the tests below.
 
-- EVALUATING MENTOR: Zack Almquist <zalmquis@uw.edu> is the author of the `UScensus2010` suite of R packages, and a sociology professor at UW.
+- EVALUATING MENTOR: Zack Almquist <zalmquis@uw.edu> is the author of the `UScensus2010` suite of R packages, and a sociology and statistics professor, Senior Data Scientist at the eScience Institute at the University of Washington and the Training Core PI for the Center for Studies in Demography and Ecology at UW. 
 - Neal Fultz <nfultz@ucla.edu> previously mentored for GSoC for the `grpc` R package, the author of `grpc` and other packages, and is the data science lead at UCLA Social Science Computing, the principal of NJNM consulting, and was coorganizer of the Los Angeles R User Group from 2010-2014.
 - Mike Tzen <michael@ccpr.ucla.edu> is Director of Statistics for UCLA California Center for Population Research, and was previously a mathematical statistician at the US Census.
 
