@@ -70,6 +70,10 @@ make them specific for your project.
 - Medium: Create a chloropleth (by county) of the median age for the corresponding state.
 - Hard: Review the source code of UScensus2010 (see eg ROpenSci reviewer guide), and make suggestions for improvement. Optionally, implement those suggestions and PR the repository.
 
+## References
+
+- R-pkg-devel thread on pre-packaged spatial data sets - https://stat.ethz.ch/pipermail/r-package-devel/2022q1/007633.html
+
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
