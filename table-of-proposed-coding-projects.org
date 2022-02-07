@@ -13,6 +13,7 @@ Test and post a link to your solution on the proposal's wiki page.
 | [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]] | Need contributor | Dean Markwick, TD Hocking | ? |
 | [[StochOptim - R wrapper for stochastic optimization | [StochOptim]] | Need contributor | John C. Nash, Hans Werner Borchers, Paulo Cortez | ? |
 | [[USCensus 2020 Package and Modernization]] | Need contributor | Zack Almquist, Neal Fultz, Mike Tzen | ? |
+| [[Greedy GCCD ]] | Need contributor | TD Hocking, ? | NA |
 
 
 Project ideas have a 'Status' column which describes the current
