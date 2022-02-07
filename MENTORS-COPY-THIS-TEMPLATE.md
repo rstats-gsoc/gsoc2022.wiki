@@ -10,7 +10,7 @@ aren't they good enough?
 
 ## Details of your coding project
 
-What exactly do you want your contributor to code in the 3-month deadline?
+What exactly do you want your contributor to code in the 10 week coding period?
 What functions? What do they do? Docs? Tests? Vignettes?
 
 ## Expected impact
