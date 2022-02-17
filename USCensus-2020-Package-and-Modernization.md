@@ -73,6 +73,7 @@ make them specific for your project.
 ## References
 
 - R-pkg-devel thread on pre-packaged spatial data sets - https://stat.ethz.ch/pipermail/r-package-devel/2022q1/007633.html
+- Bureau webinar on 2020 data quality (Mar 3) - https://content.govdelivery.com/accounts/USCENSUS/bulletins/30af71e
 
 ## Solutions of tests
 
