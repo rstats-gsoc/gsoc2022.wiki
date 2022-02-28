@@ -102,7 +102,7 @@ column for each rule) and edges.
 Poisson loss and no constraints, but there is no implementation available for the
 optimal partitioning model (best K-segment model for a single penalty
 parameter, without computing the models with 1,...,K-1 segments). The
-goal of this test is to modify the code in the =coseg= package, in
+goal of this test is to modify the code in the =PeakSegOptimal= package, in
 order to implement a solver for the optimal partitioning problem with
 Poisson loss and no constraints. Begin by studying [[https://github.com/tdhock/coseg/blob/master/src/PeakSegFPOPLog.cpp][PeakSegFPOPLog.cpp]]
 which implements the optimal partitioning model for the Poisson loss
