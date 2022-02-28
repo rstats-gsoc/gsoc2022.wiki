@@ -4,7 +4,7 @@ Contributors, please look for a project that interests you in the table
 below. Before emailing project mentors, please do at least one project
 Test and post a link to your solution on the proposal's wiki page.
 
-New in 2022: each proposal must indicate number of hours required (175 for medium projects, 250 for large projects) in the Hours column.
+New in 2022: each proposal must indicate number of hours required (175 for medium projects, 350 for large projects) in the Hours column.
 
 | Proposal                                | Hours      | Status/Results   | Mentors                                                                         | Non-R languages? |
 |-----------------------------------------+------------+------------------+---------------------------------------------------------------------------------+------------------|
