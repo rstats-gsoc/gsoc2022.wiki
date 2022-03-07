@@ -16,7 +16,8 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[StochOptim][StochOptim - stochastic optimization]]    |        350 | Need contributor | John C. Nash, Hans Werner Borchers, Paulo Cortez                                | ?                |
 | [[USCensus 2020 Package and Modernization]] |        350 | Need contributor | Zack Almquist, Neal Fultz, Mike Tzen                                            | ?                |
 | [[Greedy GCCD ]]                            |        350 | Need contributor | TD Hocking, ?                                                                   | NA               |
-| [[RcppDeepState]]                           |        350 | Need contributor | TD Hocking, ?                                                                   |                  |
+| [[RcppDeepState]]                           |        350 | Need contributor | TD Hocking, ?                                                                   | C++              |
+| [[Rperform]]                                |        350 | Need contributor | TD Hocking, ?                                                                   | NA               |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
