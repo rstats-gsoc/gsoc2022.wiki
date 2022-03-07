@@ -50,11 +50,10 @@ contacting the mentors above.
 - Medium: create a new github repo for your Easy action, maybe call it
   custom-check, and use that new github action on your R package
   github repo.
-- Hard: download RcppDeepState and run it on a CRAN R package with
-  Rcpp code. Compare your results to those shown on the [RcppDeepState
-  test results
-  page](https://akhikolla.github.io./packages-folders/). Any
-  differences?
+- Hard: download Rperform and run it on an R package which uses
+  testthat, is on GitHub, and has several branches/PRs. For example
+  - https://github.com/tdhock/nc/pulls?q=is%3Apr+
+  - https://github.com/tdhock/PeakSegDisk/pulls?q=is%3Apr
 
 ## Solutions of tests
 
