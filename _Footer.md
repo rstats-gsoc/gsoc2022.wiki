@@ -1,1 +1,0 @@
-[1] Ajay Chawda, [Github Profile](https://github.com/ajaychawda58), [Test Tasks](https://github.com/ajaychawda58/dirichletprocess_test_task)
