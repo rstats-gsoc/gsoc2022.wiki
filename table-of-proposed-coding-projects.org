@@ -18,6 +18,7 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[Greedy GCCD ]]                            |        350 | Need contributor | TD Hocking, ?                                                                   | NA               |
 | [[RcppDeepState]]                           |        350 | Need contributor | TD Hocking, ?                                                                   | C++              |
 | [[Rperform]]                                |        350 | Need contributor | TD Hocking, ?                                                                   | NA               |
+| [[Network analysis for input-output tables]] |        350 | Need contributor | Jun Yan, Panpan Zhang                                  | C++              |
 
 Project ideas have a 'Status' column which describes the current
 status of mentor and contributor interest.  Project ideas where no contributor
