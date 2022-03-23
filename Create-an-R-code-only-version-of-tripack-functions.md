@@ -8,13 +8,11 @@ The R package [tripack](https://cran.r-project.org/web/packages/tripack/index.ht
 
 ## Details of your coding project
 
-What exactly do you want your contributor to code in the 10 week coding period?
-What functions? What do they do? Docs? Tests? Vignettes?
+The task for this project is to write an R package, that implements the constrained Delaunay triangulation, that can be used to substitute for the existing tripack package. The package needs to be CRAN-ready and have its own pkgdown site, with a short vignette.
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+This package will help the alphahull package to remove the dependency on the FORTRAN code, and thus allow it to have a non-ACM license (which is discouraged by CRAN). The new [cassowaryr](https://numbats.github.io/cassowaryr/) package, for finding unusual shapes in scatterplots, might then be acceptable for CRAN because it will not require the ACM license.
 
 ## Mentors
 
@@ -40,11 +38,8 @@ EVALUATING mentor then your project will not be accepted. Example:
 Contributors, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the
-  author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+- EVALUATING MENTOR: Di Cook <dicook@monash.edu> is a developer of the cassowaryr package, and maintainer/author of numerous R packages. She has also co-mentored approximately 10 GSoC projects.
+- MENTOR: .
 
 
 ## Tests
