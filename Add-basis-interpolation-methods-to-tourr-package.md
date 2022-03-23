@@ -4,17 +4,15 @@ The tour is a technique to visualize high-dimensional data from a sequence of lo
 
 ## Related work
 
-This project will build on the existing [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package. 
+This project will build on the existing [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package. The current interpolation method for the grand tour, and parts of the other tours is geodesic. This interpolates between planes, by finding the shortest angle between them, and it ensures that all of the rotation in a tour path is out of the viewing plane. 
 
 ## Details of your coding project
 
-What exactly do you want your contributor to code in the 10 week coding period?
-What functions? What do they do? Docs? Tests? Vignettes?
+This project is related to [Issue 110](https://github.com/ggobi/tourr/issues/110) on the [tourr GitHub repo](https://github.com/ggobi/tourr). The task is to take existing R code for doing basis interpolation and integrate it as an alternative interpolation method for tour, writing a vignette explaining the interpolation methods and why and where to use each one. 
 
 ## Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
+This package is one of the few available for visualising high-dimensional data. It is used in many university courses on multivariate data, and machine learning. It is also reasonably broadly used in industry. 
 
 ## Mentors
 
@@ -42,7 +40,7 @@ of the tests below.
 
 - EVALUATING MENTOR: Ursula Laa <ursula.laa@boku.ac.at> is the
   author of the slice tour and section pursuit code in the [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package.
-- ADDITIONAL MENTOR <dicook@monash.edu> is the maintainer of the [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package, and developer of several methods provided in the package. 
+- MENTOR <dicook@monash.edu> is the maintainer of the [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package, and developer of several methods provided in the package. 
 
 
 ## Tests
