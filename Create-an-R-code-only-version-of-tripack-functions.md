@@ -36,15 +36,9 @@ you ask, the easier it will be for you to choose between the contributors
 that apply for your project!  Please modify the suggestions below to
 make them specific for your project.
 
-- Easy: something that any useR should be able to do, e.g. download
-  some existing package listed in the Related Work, and run it on some
-  example data.
-- Medium: something a bit more complicated. You can encourage contributors
-  to write a script or some functions that show their R coding
-  abilities.
-- Hard: Can the contributor write a package with Rd files, tests, and
-  vignettes? If your package interfaces with non-R code, can the
-  contributor write in that other language?
+- Easy: Write a function to connect any five points into three triangles. The input should be the points, as a matrix, and the output should be a list with two elements, the points, and the edges connecting the points.
+- Medium: Create a small R package, that contains this function, some sample data, that passes R CRAN checks. 
+- Hard: Build a pkgdown site complete with a vignette for the package.
 
 ## Solutions of tests
 
