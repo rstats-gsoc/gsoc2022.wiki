@@ -4,7 +4,7 @@ Delaunay triangulation can be useful in the fitting of bivariate surfaces over n
 
 ## Related work
 
-The R package [tripack](https://cran.r-project.org/web/packages/tripack/index.html) is used by numerous other packages, but it is based on legacy FORTRAN code. The algorithm is documented in [C;ine and Rena (1990)](https://www.jstor.org/stable/pdf/2157806.pdf), and it would be helpful for many other people's work to have it natively coded in R.
+The R package [tripack](https://cran.r-project.org/web/packages/tripack/index.html) is used by numerous other packages, but it is based on legacy FORTRAN code. The algorithm is documented in [Cline and Rena (1990)](https://www.jstor.org/stable/pdf/2157806.pdf), and it would be helpful for many other people's work to have it natively coded in R.
 
 ## Details of your coding project
 
