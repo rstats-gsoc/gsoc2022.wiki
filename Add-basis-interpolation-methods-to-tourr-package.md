@@ -1,12 +1,10 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+The tour is a technique to visualize high-dimensional data from a sequence of low-dimensional projections. It can be used to explore data for clusters, outliers and non-linear relationships. It is also for useful with modeling, to check assumptions such as multicollinearity, and for checking boundaries between classes in supervised classification problems. 
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+This project will build on the existing [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package. 
 
 ## Details of your coding project
 
