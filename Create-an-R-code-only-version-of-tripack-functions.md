@@ -1,12 +1,10 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Delaunay triangulation can be useful in the fitting of bivariate surfaces over non-convex regions, and solving of closest node and shortest path problems in the presence of physical barriers (e.g., the shortest water route from Athens to Liverpool or the optimai path of a robot making its mail delivery route on the floor of a business establishment).
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+The R package [tripack](https://cran.r-project.org/web/packages/tripack/index.html) is used by numerous other packages, but it is based on legacy FORTRAN code. The algorithm is documented in [C;ine and Rena (1990)](https://www.jstor.org/stable/pdf/2157806.pdf), and it would be helpful for many other people's work to have it natively coded in R.
 
 ## Details of your coding project
 
