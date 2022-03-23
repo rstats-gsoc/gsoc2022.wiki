@@ -42,11 +42,9 @@ EVALUATING mentor then your project will not be accepted. Example:
 Contributors, please contact mentors below after completing at least one
 of the tests below.
 
-- EVALUATING MENTOR: Toby Hocking <toby.hocking@r-project.org> is the
-  author of R packages X and Y.
-- Other Dev <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
+- EVALUATING MENTOR: Ursula Laa <ursula.laa@boku.ac.at> is the
+  author of the slice tour and section pursuit code in the [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package.
+- ADDITIONAL MENTOR <dicook@monash.edu> is the maintainer of the [tourr](https://cran.r-project.org/web/packages/tourr/index.html) package, and developer of several methods provided in the package. 
 
 
 ## Tests
