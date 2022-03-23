@@ -28,14 +28,6 @@ of the tests below.
 Contributors, please do one or more of the following tests before
 contacting the mentors above.
 
-MENTORS: write several tests that potential contributors can do to
-demonstrate their capabilities for this particular project.  Ask some
-hard questions that will give you insight about how the contributors write
-code to solve problems. You'll see that the harder the questions that
-you ask, the easier it will be for you to choose between the contributors
-that apply for your project!  Please modify the suggestions below to
-make them specific for your project.
-
 - Easy: Write a function to connect any five points into three triangles. The input should be the points, as a matrix, and the output should be a list with two elements, the points, and the edges connecting the points.
 - Medium: Create a small R package, that contains this function, some sample data, that passes R CRAN checks. 
 - Hard: Build a pkgdown site complete with a vignette for the package.
