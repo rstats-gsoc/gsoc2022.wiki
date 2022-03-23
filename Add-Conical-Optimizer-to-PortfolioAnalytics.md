@@ -60,8 +60,8 @@ In addition to the test above, applicants should demonstrate that they have:
 
 Students, please email the results of your tests to the mentors and add a link to your profile or website below.
 
+Doug Martin: martinrd3d@gmail.com
 Brian Peterson: brian@braverock.com  
-Justin M. Shea: jshea@roosevelt.edu  
 Peter Carl: pcarl@gsb.uchicago.edu
 
 
