@@ -1,6 +1,6 @@
 ## Background
 
-An input-output table records the transactions among the regions/sectors in an economy. It defines a special kind of weighted directed network. Regional, national or multi-national input-out tables are challenging to produce, but in recent years, many have become publicly available (references to be added). Such tables are important subjects of study for economists, environmentalists, and governments, among others. Advances in social network analytics 
+An input-output table records the transactions among the regions/sectors in an economy. It defines a special kind of weighted directed network. Regional, national or multi-national input-out tables are challenging to produce, but in recent years, many have become [publicly available](https://www.iioa.org/news/io-data.html). Such tables are important subjects of study for economists, environmentalists, and governments, among others. Advances in social network analytics 
 
 
 ## Related work
@@ -34,8 +34,8 @@ The package will benefit researchers working on input-output tables as well as r
 
 ## Mentors
 
-- EVALUATING MENTOR: Jun Yan <jun.yan@uconn.edu> is a co-developer of R packages [copula](https://CRAN.R-project.org/package=copula), [geepack](https://CRAN.R-project.org/package=geepack), and [splines2](https://CRAN.R-project.org/package=splines2), among others. He was a GSOC-R mentor in 2018.
-- Panpan Zhang <other.dev@gmail.com> is an expert in applied probability and network analysis. He is a co-developer of the R package [wdnet](https://gitlab.com/wdnetwork/wdnet).
+- EVALUATING MENTOR: [Jun Yan](http://merlot.stat.uconn.edu/~jyan/) <jun.yan@uconn.edu> is a co-developer of R packages [copula](https://CRAN.R-project.org/package=copula), [geepack](https://CRAN.R-project.org/package=geepack), and [splines2](https://CRAN.R-project.org/package=splines2), among others. He was a GSOC-R mentor in 2018.
+- [Panpan Zhang](https://panpanzhang99299.github.io) <panpan.zhang@pennmedicine.upenn.edu> is an expert in applied probability and network analysis. He is a co-developer of the R package [wdnet](https://gitlab.com/wdnetwork/wdnet).
 
 
 ## Tests
