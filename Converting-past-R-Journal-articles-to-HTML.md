@@ -20,7 +20,7 @@ Contributors, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Heather Turner <heather.turner@r-project.org> is a past editor of the R Journal, who contributed to its infrastructure during her time on the editorial board. She is author of several CRAN packages, notably the statistical modelling packages gnm, BradleyTerry2 and PlackettLuce. She was a GSoC co-mentor in 2021.
-- EVALUATING MENTOR: Di Cook <dicook@monash.edu> is currently executive editor, and past editor-in-chief, of the R Journal. She has made the style changes to deliver the journal articles in both html and pdf, and is keen to see the archives converted to html also. She is an author of numerous R packages, and has been a GSoC co-mentor on more than 10 successful projects. 
+- CO-MENTOR: Di Cook <dicook@monash.edu> is currently executive editor, and past editor-in-chief, of the R Journal. She has made the style changes to deliver the journal articles in both html and pdf, and is keen to see the archives converted to html also. She is an author of numerous R packages, and has been a GSoC co-mentor on more than 10 successful projects. 
 
 
 ## Tests
