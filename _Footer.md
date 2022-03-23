@@ -1,1 +1,1 @@
-Student 1 Simran, https://github.com/67simran , https://github.com/67simran/RSQlite-simran/blob/main/India%20temp%20time%20series.R
+Please do not edit this footer! Instead click Edit button in upper left.
