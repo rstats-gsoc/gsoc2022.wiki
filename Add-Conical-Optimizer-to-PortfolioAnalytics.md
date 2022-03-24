@@ -1,23 +1,23 @@
 ## Background
 
-[`PortfolioAnalytics`](https://github.com/braverock/PortfolioAnalytics/) provides an R package for optimization of complex multi-objective portfolios. `PortfolioAnalytics` supports multiple solvers so that a user can specify how to attempt to construct an optimal portfolio.
+[`PortfolioAnalytics`](https://github.com/braverock/PortfolioAnalytics/) provides an R package for optimization of complex multi-objective portfolios. `PortfolioAnalytics` supports multiple solvers so that a user can select the best solver for their portfolio optimization problem.
 
-This project would look to add an a conical optimizer to `PortfolioAnalytics` to give the user additional options for efficient convergence of their portfolio objectives.
+This project would use CVXR to add an a conical optimizer to `PortfolioAnalytics` to allow users to solve portfolio optimization problems not currently supported by `PortfolioAnalytics`.
 
 The benefits of a conical optimizer in portfolio management and the motivation to use CVXR as the object-oriented modeling language include the following:
 * CVXR supports a common modeling paradigm for a very wide range of optimizers, including two conic solvers (ECOS and SCS)
   * A conic solver provides a way to construct portfolios that minimize expected quadratic shortfall (EQS), called SMCR second order special case of higher order coherent risk measures in Krokhmal (2007)
 * It allows efficient solutions for large (1000+ constituent) portfolios
 * It allows for solving portfolio optimization problems with quadratic constraints
-* It allows robust solutions (Ceria et al. 2006) to be considered alongside standard non-robust mean-variance solutions
+* It allows robust portfolio optimization as proposed by Ceria et al. 2006 to implemented
 * It allows for multi-period optimization solutions encompassing a planning horizon that includes more than one-step-ahead rebalancing
 
-PortfolioAnalytics uses xts and R base plotting to construct many charts of the analytical output.
+`PortfolioAnalytics` uses `xts` and R base plotting to construct many charts of the analytical output.
 
 
 ## Related Work
 
-`PortfolioAnalytics` is considered a 'core' project for financial analysis in R. This project seeks to extend the functionality and make it more useful to more people and for more solver targets (portfolio objectives).  That said, several well-known packages may cover similar functionality and could be used as dependencies or referenced in the development of this package:
+`PortfolioAnalytics` is considered a 'core' project for financial analysis in R. This project seeks to extend the functionality and make it more useful to more people and for more solver targets (portfolio objectives).  That said, the following complementary packages may be useful as dependencies or referenced in the ongoing development of `PortfolioAnalytics`:
 
 1. The R package `FactorAnalytics`  contains fitting and analysis methods for the three main types of factor models used in conjunction with portfolio construction, optimization and risk management, namely fundamental factor models, time series factor models and statistical factor models.  It also provides the covariance matrix for use by PerformanceAnalytics mean-variance optimization.
 2. Another R package, `PerformanceAnalytics`, provides an extensive set of functions for evaluating performance and risk characteristics of funds, assets, or portfolios.
@@ -28,6 +28,8 @@ PortfolioAnalytics uses xts and R base plotting to construct many charts of the 
 Add the conical optimizer from the package [`cvxr`](https://cran.r-project.org/web/packages/CVXR/index.html) ((see Fu, Narasimhan, and Boyd (2020)) in a way that is implemented consistently with other optimizers in PortfolioAnalytics.
 
 Add constraints and objectives to the PortfolioAnalytics package that can be solved with a conical optimizer. See Tables 1-3 in Perrin and Roncalli (2020) for ideas. Also see Markowitz et al. (2020) for semivariance objectives.
+
+Use the CVXR based implementation of conic optimization in `PortfolioAnalytics` to implement the following: (1) Mean-variance optimization with an inequality portfolio variance constraint, and (2) Expected Quadratic Shortfall (EQS) with standard portfolio weights constraints. If time permits, also implement Robust Portfolio optimization as described by Ceria et al. (2006).
 
 Write vignettes showing how the package and/or functions might be applied in practice or with example data. Demonstrate how the new optimizer allows a user to produce multi-period optimizations Boyd et al. (2017) and/or take drawdown into account Nystrup et al. (2019).
 
