@@ -44,5 +44,4 @@ contacting the mentors above.
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
-  RESULTS.
+- CONTRIBUTOR 1: A Adarsh, [GITHUB PROFILE](https://github.com/adarshgowdaa/), [TEST RESULTS.](https://github.com/adarshgowdaa/rjournal_ggplot2)
