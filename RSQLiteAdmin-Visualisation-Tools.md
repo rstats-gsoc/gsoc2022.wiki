@@ -36,7 +36,7 @@ Contributors, please contact mentors below after completing at least one of the 
 ## Tests
 
 Contributors, please do one or more of the following tests before contacting the mentors above.
-* Easy: Install the package rsqliteadmin from CRAN and play around with all the features. Create a database, add a table and import some data. Edit, search and export it.
+* Easy: Install the package rsqliteadmin from CRAN and play around with all the features. Create a database, add a table and import some data. Edit, search, and export it.
 * Medium 1: Plot a time-series line chart on a dataset of your choice with different variables in a single chart. Customize it to make it clear and insightful.
 * Medium 2: Create a simple package using the Golem R package that contains a Shiny application to view the chart above.
 * Hard: Implement a “select/deselect all” button in the export data module of the _rsqliteadmin_ package. Submit a pull request for the same.
@@ -46,3 +46,5 @@ Contributors, please do one or more of the following tests before contacting the
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- Anushka Gupta, [Github Profile](https://github.com/Anushka7310), [Test Solutions](https://github.com/Anushka7310/RSQLiteAdmin-Visualisation-Tools-Test-Solutions)
+ 
