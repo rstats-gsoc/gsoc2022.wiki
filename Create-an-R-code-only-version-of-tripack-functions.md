@@ -20,7 +20,7 @@ Contributors, please contact mentors below after completing at least one
 of the tests below.
 
 - EVALUATING MENTOR: Di Cook <dicook@monash.edu> is a developer of the cassowaryr package, and maintainer/author of numerous R packages. She has also co-mentored approximately 10 GSoC projects.
-- MENTOR: .
+- MENTOR: Harriet Mason <harriet.mason@monash.edu> is a developer and maintainer of the cassowaryr package and a current PhD student at Monash University.
 
 
 ## Tests
