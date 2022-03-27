@@ -24,6 +24,7 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[Create an R code only version of tripack functions]] |        350 | Need contributor | Di Cook, ?                                   |               |
 | [[Add Conical Optimizer to PortfolioAnalytics]] | 350 | Need contributor | Steve Murray, Doug Martin | |
 | [[imputeTestbenchG: imputation testbench for Genomics data]] | 350 | Need contributor | Neeraj Dhanraj Bokde, TBA | |
+| [[VedicDateTime]] | 175 | Need contributor | Neeraj Dhanraj Bokde, TBA | |
 
 
 Project ideas have a 'Status' column which describes the current
