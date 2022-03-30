@@ -1,9 +1,9 @@
 # Background
 
-In this project, you shall explore and implement several investment strategies in `R`, as inspired by
+In this project, you shall reproduce work from key papers referenced in
 [Expected Returns: _An Investors Guide to Harvesting Market Rewards_](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727) by 
 [Antti Ilmanen](https://www.aqr.com/About-Us/OurFirm/Antti-Ilmanen).
-
+ 
 From the Description;
 
 > This comprehensive reference delivers a toolkit for harvesting market rewards 
@@ -18,14 +18,12 @@ surveys of risk-based and behavioral theories, and practical insights.
 
 # Related work
 
-Your objective will be to reproduce key papers suggested by the text and test 
-performance on current market conditions with `R` if possible. You will use functions found
-in popular `R` in finance packages such as `FactorAnalytics`, 
+You will use functions found in popular `R` in finance packages such as `FactorAnalytics`, 
 `PerformanceAnalytics` and `PortfolioAnalytics`. 
 
 In some cases, this will involve fixing issues and making PRs in those packages, 
-but you will also need to write functions of your own to streamline workflows and implement solutions. 
-While these packages are excellent and widely used, there are gaps in the workflows we'd like to fill.
+but you will also need to write functions of your own to implement solutions. 
+While these packages are excellent and widely used, there are gaps that will need to be filled.
 
 # Details of the `Expected Returns` project
 
