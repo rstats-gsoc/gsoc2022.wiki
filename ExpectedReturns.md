@@ -83,16 +83,17 @@ _Commodities for the Long Run_
 
 # Mentors
 
-- EVALUATING MENTOR [Prof. Justin M. Shea](https://www.linkedin.com/in/justinmshea/)
+- EVALUATING MENTOR [Justin M. Shea, Executive Director & Assistant Teaching Prof.](https://www.linkedin.com/in/justinmshea/)
 author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contributor
 to `PerformanceAnalytics` and `FactorAnalytics` packages. This will be his 4th
-year mentoring at GSoC.
-- [Prof. Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
+year mentoring at GSoC. jshea@roosevelt.edu
+- [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
 developed numerous popular R packages for quantitative finance, and has been a 
 GSOC administrator from 2008-2021.
-- [Erol Biceroglu, Senior Investment Policy Analyst](https://www.linkedin.com/in/erolbiceroglu/)
+- [Erol Biceroglu, Manager - Investment Policy](https://www.linkedin.com/in/erolbiceroglu/)
 - [Peter Carl, Portfolio Manager](https://www.linkedin.com/in/peter-carl-59160/)
-- [Soumya Kalra, Operations Analytics Manager](https://www.linkedin.com/in/soumyakalra/)
+- [Soumya Kalra, Senior Analytics Manager](https://www.linkedin.com/in/soumyakalra/)
+- [Jasen Mackie, Data Science Team Lead](https://www.linkedin.com/in/jasenmackie/)
 
 # Student-developer
 
@@ -124,7 +125,7 @@ example.
 
 Students, please post a link to your test results here.
 
-- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE (DO NOT POST YOUR RESULTS IN PUBLIC, PLEASE EMAIL 
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE (DO NOT POST YOUR RESULTS IN PUBLIC, PLEASE EMAIL MENTORS)
 
 
 [Ilmanen, Anti. 2011. “Expected Returns.” John Wiley & Sons Ltd. ISBN: 978-1-119-99072-7](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727)
