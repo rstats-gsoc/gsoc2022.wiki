@@ -1,6 +1,6 @@
 # Background
 
-In this project, you shall explore and implement several investment strategies in `R`, as inspired by one of the most interesting investment references on the topic 
+In this project, you shall explore and implement several investment strategies in `R`, as inspired by
 [Expected Returns: _An Investors Guide to Harvesting Market Rewards_](https://www.wiley.com/en-us/Expected+Returns%3A+An+Investor%27s+Guide+to+Harvesting+Market+Rewards-p-9781119990727) by 
 [Antti Ilmanen](https://www.aqr.com/About-Us/OurFirm/Antti-Ilmanen).
 
@@ -18,8 +18,8 @@ surveys of risk-based and behavioral theories, and practical insights.
 
 # Related work
 
-Your objective will be to reproduce key approaches suggested by the text and test 
-performance on current market conditions with `R`. You will use functions found
+Your objective will be to reproduce key papers suggested by the text and test 
+performance on current market conditions with `R` if possible. You will use functions found
 in popular `R` in finance packages such as `FactorAnalytics`, 
 `PerformanceAnalytics` and `PortfolioAnalytics`. 
 
@@ -27,7 +27,7 @@ In some cases, this will involve fixing issues and making PRs in those packages,
 but you will also need to write functions of your own to streamline workflows and implement solutions. 
 While these packages are excellent and widely used, there are gaps in the workflows we'd like to fill.
 
-# Details of the `Expected Returns: Open Source Factor Modeling` project
+# Details of the `Expected Returns` project
 
 Mentors will guide your understanding of the topic, support your use of best 
 practices in software development for quantitative finance using `R`, and 
@@ -35,12 +35,12 @@ provide market data for validating these approaches.
 
 Ultimately, this work will be organized into an open source `R` package. It will 
 complement the text and provide data, functions, and reproducible examples to 
-guide academics, practitioners, and hobbyists in the `R` community in applying 
+guide academics, practitioners, and hobbyists in the `R` in applying 
 the work to their own research or portfolio management endeavors.
 
 Students engaged in this project will obtain a deeper understanding of:  
 i) Data Science applications in finance  
-ii) Quantitative Analysis of active portfolio management  
+ii) Factor Analysis & active portfolio management  
 
 ## Approaches to Dynamic asset weighting
 
