@@ -21,15 +21,17 @@ In short, each contributor selected for a GSoC project will get paid to work on 
 See: [[table of proposed coding projects]]
 ** Status and Timeline
 Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]: 
-| When | What                                                                   |
-|------+------------------------------------------------------------------------|
-| Feb 7 | Mentoring organizations can begin submitting applications to Google    |
-| Feb 21| Org app deadline                                                       |
-| Apr 19| Contributor applications due                                               |
-| May 12| Contributor slot requests due from Org Admins                              |
-| May 20| Accepted contributors/projects announced                                   |
-| May 20-June 12     | Community bonding period                                               |
-| June 13-Sept 12 | Coding period                                                  |
-| July 29| Phase 1 evals due                                                      |
-| Sept 12 | Contributors submit project along with final evaluation of their mentor(s) |
-| Sept 19| Mentors submit final evaluations of contributors |
+| When            | What                                                                |
+|-----------------+---------------------------------------------------------------------|
+| Feb 7           | Mentoring organizations can begin submitting applications to Google |
+| Feb 21          | Org app deadline                                                    |
+| Apr 19          | Contributor applications due                                        |
+| May 12          | Contributor slot requests due from Org Admins                       |
+| May 20          | Accepted contributors/projects announced                            |
+| May 20-June 12  | Community bonding period                                            |
+| June 13-Sept 12 | Coding/work period                                                  |
+| July 29         | Phase 1 evals due                                                   |
+| Sept 12         | Contributors submit final work product and mentor evals             |
+| Sept 19         | Mentors submit final evaluations of contributors                    |
+| Nov 21          | Extended timeline: Contributors submit final work product           |
+| Nov 28          | Extended timeline: Mentors submit final evaluations of contributors |

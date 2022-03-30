@@ -1,3 +1,12 @@
+** What is new since 2022?
+
+- Students are now called contributors.
+- No proof of college enrollment required. https://developers.google.com/open-source/gsoc/faq#what_are_the_eligibility_requirements_for_participation
+- Two project sizes, 175 and 350 hours over 12 weeks. (previous year
+  was 10 weeks, or about 350-400 hours total if student works 35-40
+  hours per week)
+- Extended timeline coding period starts June 13 and ends Nov 21 rather than Sept 12.
+
 ** What contact info should mentors provide?
 
 Mentors should ideally provide an email and github ID so contributors can easily get in touch. Mentors may be provide other contact info (linkedin etc) but that is not a substitute for email/github which are the most important.
