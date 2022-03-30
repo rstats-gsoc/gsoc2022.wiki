@@ -83,7 +83,7 @@ author of `neverhpfilter`, `wooldridge`, and `phoenixdown` R packages. Contribut
 to `PerformanceAnalytics` and `FactorAnalytics` packages. This will be his 4th
 year mentoring at GSoC. jshea@roosevelt.edu
 - [Brian Peterson](https://www.linkedin.com/in/briangpeterson/) has 
-developed many of the most popular R packages for quantitative finance, and has been a 
+developed some of the most popular R packages for quantitative finance, and has been a 
 GSOC administrator from 2008-2022.
 - [Erol Biceroglu, Manager - Investment Policy](https://www.linkedin.com/in/erolbiceroglu/)
 - [Peter Carl, Portfolio Manager](https://www.linkedin.com/in/peter-carl-59160/)
