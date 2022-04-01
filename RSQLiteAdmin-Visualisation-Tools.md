@@ -47,6 +47,6 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 - Anushka Gupta, [Github Profile](https://github.com/Anushka7310), [Test Solutions](https://github.com/Anushka7310/RSQLiteAdmin-Visualisation-Tools-Test-Solutions)
-- Simran Chaudhary, [Github Profile](https://github.com/67simran), [Test Solutions](https://github.com/67simran/RSQlite-simran)
+- Simran Chaudhary, [Github Profile](https://github.com/67simran), [Test Solutions](https://github.com/67simran/Rgitsimran)
 - Umang Majumder, [Github Profile](https://github.com/ZeroDawn0D), [Test Solutions](https://github.com/ZeroDawn0D/airticket)
  
