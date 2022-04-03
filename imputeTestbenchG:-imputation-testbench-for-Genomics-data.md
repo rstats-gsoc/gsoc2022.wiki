@@ -24,7 +24,7 @@ This project will introduce a new R package that can be a stepping stone in Auto
 ## Mentors
 
 EVALUATING MENTOR: **Neeraj Dhanraj Bokde**, Postdoctoral researcher, Aarhus University, Denmark. [neerajdhanraj@gmail.com](neerajdhanraj@gmail.com). 
-Neeraj is Ph.D. in Data Science and contributed several R packages related to time series analysis, testbenches, and domain-specific ones. Neeraj has been a GSOC mentor since 2020.
+Neeraj is Ph.D. in Data Science and contributed several R packages related to time series analysis, testbenches, and domain-specific ones. Neeraj has been a GSOC mentor since 2020. [https://www.neerajbokde.in/](https://www.neerajbokde.in/)
 
 Co-mentor: **Mogens Sandø Lund**, Director and Head of Center for Quantitative Genetics and Genomics, Aarhus University, Denmark. [mogens.lund@qgg.au.dk](mogens.lund@qgg.au.dk). Mogens has focused on research on developing and applying statistical genetic models to estimate population parameters, effects of single genes, and prediction of total genetic merit using genome-wide markers.
 
