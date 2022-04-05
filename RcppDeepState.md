@@ -44,6 +44,8 @@ of the tests below.
   author of numerous R packages, and was the PI on the [R consortium
   RcppDeepState
   grant](https://www.r-consortium.org/projects/awarded-projects/2019-group-2#rcppdeepstate,+a+simple+way+to+fuzz+test+compiled+code+in+r+packages).
+- Randy Lai <randy.cs.lai@gmail.com> is a data scientist and is the
+  author of various R packages and R related software.
 - TODO <other.dev@gmail.com> is an expert in machine learning,
   and has previous GSOC experience with
   NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
