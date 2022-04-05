@@ -62,3 +62,4 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 - Shiying Xiao, [GitHub Profile](https://github.com/Carol-seven), [Easy Test](https://github.com/Carol-seven/gsoc2022Easy), [Medium Test](https://github.com/Carol-seven/IOcoef).
+- Fabrizio Sandri,  [GitHub profile](https://github.com/FabrizioSandri),  [Easy tests](https://github.com/FabrizioSandri/Gsoc-R-easy) and  [Medium-Hard tests](https://github.com/FabrizioSandri/Gsoc-R) 
