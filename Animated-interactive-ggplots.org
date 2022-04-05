@@ -148,4 +148,4 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 
-Anthony Weidner | [[https://github.com/AnthonyWeidner][Github Profile]] | [[https://github.com/AnthonyWeidner/rstats-gsoc2022-animint2-ggplots][Test and Exercise Results]]
+Anthony Weidner | [[https://github.com/AnthonyWeidner][GitHub Profile]] | [[https://github.com/AnthonyWeidner/rstats-gsoc2022-animint2-ggplots][Test and Exercise Results]]
