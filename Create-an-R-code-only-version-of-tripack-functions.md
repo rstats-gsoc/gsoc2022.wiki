@@ -37,3 +37,4 @@ contacting the mentors above.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
+- Umang Majumder, [Github Profile](https://github.com/ZeroDawn0D/), [Test Solution](https://github.com/ZeroDawn0D/trianglegsoc)
