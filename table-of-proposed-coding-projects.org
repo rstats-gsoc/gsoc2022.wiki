@@ -19,6 +19,7 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[RcppDeepState]]                           |        350 | Need contributor | TD Hocking, ?                                                                   | C++              |
 | [[Rperform]]                                |        350 | Need contributor | TD Hocking, ?                                                                   | NA               |
 | [[Network analysis for input-output tables]] |        350 | Need contributor | Jun Yan, Panpan Zhang                                  | C++              |
+| [[Track R Translations Status]] | 350 | Need contributor | Ben Ubah, TBA | Javascript|
 | [[Converting past R Journal articles to HTML]] |        350 | Need contributor | Heather Turner, Di Cook                                  |               |
 | [[Add basis interpolation methods to tourr package]] |        350 | Need contributor | Ursula Laa, Di Cook                                  |               |
 | [[Create an R code only version of tripack functions]] |        350 | Need contributor | Di Cook, Harriet Mason                                   |               |
@@ -26,7 +27,7 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[imputeTestbenchG: imputation testbench for Genomics data]] | 350 | Need contributor | Neeraj Dhanraj Bokde, Mogens Sandø Lund | |
 | [[VedicDateTime]] | 175 | Need contributor | Neeraj Dhanraj Bokde, TBA | |
 | [[ExpectedReturns]] | 350 | Need contributor | Justin M Shea, Brian Peterson, Erol Biceroglu, Soumya Kalra, Jasen Mackie | |
-| [[Track R Translations Status]] | 350 | Need contributor | Ben Ubah, ? | |
+
 
 
 Project ideas have a 'Status' column which describes the current
