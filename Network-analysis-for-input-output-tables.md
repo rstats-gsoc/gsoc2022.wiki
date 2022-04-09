@@ -58,6 +58,7 @@ contacting the mentors above.
 
 ## Solutions of tests
 
+**We have identified a student contributor. Please consider [other projects](https://github.com/rstats-gsoc/gsoc2022/wiki/table-of-proposed-coding-projects).**
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
