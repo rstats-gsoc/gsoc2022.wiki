@@ -26,7 +26,7 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[imputeTestbenchG: imputation testbench for Genomics data]] | 350 | Need contributor | Neeraj Dhanraj Bokde, Mogens Sandø Lund | |
 | [[VedicDateTime]] | 175 | Need contributor | Neeraj Dhanraj Bokde, TBA | |
 | [[ExpectedReturns]] | 350 | Need contributor | Justin M Shea, Brian Peterson, Erol Biceroglu, Soumya Kalra, Jasen Mackie | |
-
+| [[Track R Translations Status]] | 350 | Need contributor | Ben Ubah, ? | |
 
 
 Project ideas have a 'Status' column which describes the current
