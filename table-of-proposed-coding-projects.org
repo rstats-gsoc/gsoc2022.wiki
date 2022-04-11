@@ -25,8 +25,8 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[Create an R code only version of tripack functions]] |        350 | Need contributor | Di Cook, Harriet Mason                                   |               |
 | [[Add Conical Optimizer to PortfolioAnalytics]] | 350 | Need contributor | Steve Murray, Doug Martin | |
 | [[imputeTestbenchG: imputation testbench for Genomics data]] | 350 | Need contributor | Neeraj Dhanraj Bokde, Mogens Sandø Lund | |
-| [[VedicDateTime (Part A)]] | 175 | Need contributor | Neeraj Dhanraj Bokde, TBA | |
-| [[VedicDateTime (Part B)]] | 175 | Need contributor | Neeraj Dhanraj Bokde, TBA | |
+| [[VedicDateTime (Part A)]] | 175 | Need contributor | Neeraj Dhanraj Bokde, Andrés E. Feijóo-Lorenzo | |
+| [[VedicDateTime (Part B)]] | 175 | Need contributor | Neeraj Dhanraj Bokde, Andrés E. Feijóo-Lorenzo | |
 | [[ExpectedReturns]] | 350 | Need contributor | Justin M Shea, Brian Peterson, Erol Biceroglu, Soumya Kalra, Jasen Mackie | |
 
 
