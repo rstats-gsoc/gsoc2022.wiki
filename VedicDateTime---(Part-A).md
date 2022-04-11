@@ -23,7 +23,7 @@ It is expected that the contributor will have great coordination with the contri
 
 ## Expected impact
 
-This project will introduce a new calendar system that can have huge potential to discover meaningful patterns in natural time series. 
+This project will introduce a new calendar system that can have huge potential to discover meaningful patterns in natural time series. Besides, it will document the research contributions that can be a foundation for time series analysis based on a new calendar system.
 
 ## Mentors
 
