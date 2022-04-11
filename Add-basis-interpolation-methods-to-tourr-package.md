@@ -38,4 +38,3 @@ contacting the mentors above.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
-- CONTRIBUTOR 1: Bocong Zhao, [GitHub Profile](https://github.com/BocongZhao823), [Test Results.](https://github.com/BocongZhao823/gganimate_palmerpenguins)
