@@ -18,7 +18,7 @@ The goal of this coding project is to develop a new R function that can utilize 
 - Understand how lunar and solar cycles affect the date and time cycle.
 - Devise algorithms/formulas for calculating and determining the 5-limbs of Panchanga from a given Gregorian date/time and astronomical data. 
 - Developing an R function to convert Gregorian timestamp into the Vedic calendar-based timestamp, and vice-versa.
-- To document research contribution in the form of a Vignette, website, and publication. 
+- Documentation of research contribution in the form of a Vignette, website, and publication. 
 
 
 ## Expected impact
@@ -27,7 +27,7 @@ This project will contribute a new calendar system R package that can have huge 
 
 ## Mentors
 
-EVALUATING MENTOR: Neeraj Dhanraj Bokde, Postdoctoral researcher, Aarhus University, Denmark neerajdhanraj@gmail.com. Neeraj is Ph.D. in Data Science and contributed several R packages related to time series analysis, testbenches, and domain-specific ones. Neeraj has been a GSOC mentor since 2020. [https://www.neerajbokde.in/](https://www.neerajbokde.in/)
+EVALUATING MENTOR: Neeraj Dhanraj Bokde, Postdoctoral researcher, Aarhus University, Denmark neerajdhanraj@gmail.com. Neeraj is Ph.D. in Data Science and contributed several R packages related to time series analysis, testbenches, and domain-specific ones. Neeraj has been a GSOC mentor since 2020. [https://neerajbokde.in/](https://neerajbokde.in/)
 
 Co-mentor: Andrés E. Feijóo-Lorenzo, Associate Professor, University of Vigo, Spain afeijoo@uvigo.gal. Andrés is Ph.D. in Electrical Engineering and having a huge experience in wind energy analysis.
 
