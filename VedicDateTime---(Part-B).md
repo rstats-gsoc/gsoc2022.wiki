@@ -8,7 +8,7 @@ In R, most of the time related computations are performed based on the Gregorian
 
 ## Details of your coding project
 
-This project aims to develop an R package, named 'VedicDateTime', which will be having several functionalities to facilitate conversion between Gregorian and Vedic calendar systems, and examine its impact in the time series analysis domain. 
+This project aims to contribute to an R package, named 'VedicDateTime', which will be having several functionalities to facilitate conversion between Gregorian and Vedic calendar systems, and examine its impact in the time series analysis domain. 
 
 The goal of this coding project is to develop a new R function that can utilize the 'VedicDateTime' class proposed in the [another GSoC-2022 project](https://github.com/rstats-gsoc/gsoc2022/wiki/VedicDateTime---(Part-A)), and employ several algorithms/formulas convert Gregorian timestamp into the Vedic calendar-based timestamp. Apart from coding, this project demands significant research contributions to the calendar systems. It is expected that the contributor will have great coordination with the contributors of [this project](https://github.com/rstats-gsoc/gsoc2022/wiki/VedicDateTime---(Part-A)), while coding, integrating, documenting, and developing the package. The expected tasks for this project are as follows:
 
