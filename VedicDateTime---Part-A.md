@@ -4,7 +4,7 @@ Worldwide, calendars are classified into three categories, solar, lunar, and lun
 
 ## Related work
 
-In R, most of the time related computations are performed based on the Gregorian calendar system with popular class discussed [here](https://astrostatistics.psu.edu/su07/R/html/base/html/DateTimeClasses.html). However, despite being potential and tremendous possibilities in time series analysis, other calendar systems are not exercised in the R community.
+In R, most of the time related computations are performed based on the Gregorian calendar system with the popular class discussed [here](https://astrostatistics.psu.edu/su07/R/html/base/html/DateTimeClasses.html). However, despite being potential and tremendous possibilities in time series analysis, other calendar systems are not exercised in the R and Data Science community.
 
 ## Details of your coding project
 
