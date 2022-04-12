@@ -76,4 +76,5 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS. </br>
 
-Shehab Hosny, [GitHub Profile](https://github.com/Shehab7osny), [Easy Test - Results](https://github.com/Shehab7osny/calculatorRcpp)
+- Shehab Hosny, [GitHub Profile](https://github.com/Shehab7osny), [Easy Test - Results](https://github.com/Shehab7osny/calculatorRcpp)
+- Fabrizio Sandri,  [GitHub profile](https://github.com/FabrizioSandri),  [Easy-tests](https://github.com/FabrizioSandri/Gsoc-R), [Medium-tests](https://github.com/FabrizioSandri/Gsoc-RcppDeepState-Medium), [Hard-tests](https://github.com/FabrizioSandri/Gsoc-RcppDeepState-Hard)
