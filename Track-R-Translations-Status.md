@@ -1,16 +1,14 @@
 ## Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+The R project would like to create a dashboard that can help the R community quickly understand the status of translations currently achieved for the language. Discussions around this project started in the #core-translations R-Devel Slack channel.
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+A now-defunct translation dashboard (seen [here](https://web.archive.org/web/20081121220205/http://www.feferraz.net/en/P/R-Project_Translation_Status)) that can only be found through the Wayback machine written Perl.
 
 ## Details of your coding project
 
-The R project would like to create a dashboard that can help the R community quickly understand the status of translations currently achieved for the language. This dashboard will highlight the current status of translations and emphasize areas of need from volunteers in the community.
+This dashboard will highlight the current status of translations and emphasize areas of need from volunteers in the community.
 
 Two inspirational pieces (see links below) to help motivate what we have in mind are 
 1. A now-defunct version of the dashboard (seen [here](https://web.archive.org/web/20081121220205/http://www.feferraz.net/en/P/R-Project_Translation_Status) archivally) and 
