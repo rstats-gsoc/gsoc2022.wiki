@@ -149,4 +149,5 @@ Contributors, please post a link to your test results here.
   RESULTS.
 
 Anthony Weidner | [[https://github.com/AnthonyWeidner][GitHub Profile]] | [[https://github.com/AnthonyWeidner/rstats-gsoc2022-animint2-ggplots][Test and Exercise Results]]
+
 Luna Liu | [[https://github.com/Luna0618][GitHub Profile]] | [[https://github.com/Luna0618/Animated-interactive-ggplots][Test and Exercise Results]]
