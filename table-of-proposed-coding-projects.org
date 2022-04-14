@@ -28,7 +28,7 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[VedicDateTime (Part A)]] | 175 | Need contributor | Neeraj Dhanraj Bokde, Andrés E. Feijóo-Lorenzo | |
 | [[VedicDateTime (Part B)]] | 175 | Need contributor | Neeraj Dhanraj Bokde, Andrés E. Feijóo-Lorenzo | |
 | [[ExpectedReturns]] | 350 | Need contributor | Justin M Shea, Brian Peterson, Erol Biceroglu, Soumya Kalra, Jasen Mackie | |
-
+| [[Robust Portfolio Optimization]] | 350 | Need contributor | Doug Martin, Peter Carl | |
 
 
 Project ideas have a 'Status' column which describes the current
