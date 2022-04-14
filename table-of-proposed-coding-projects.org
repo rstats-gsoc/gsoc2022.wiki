@@ -9,15 +9,15 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | Proposal                                |      Hours | Status/Results   | Mentors                                                                         | Non-R languages? |
 |-----------------------------------------+------------+------------------+---------------------------------------------------------------------------------+------------------|
 | [[MENTORS-COPY-THIS-TEMPLATE]]              |            |                  |                                                                                 |                  |
-| [[Animated interactive ggplots]]            | 175 or 350 | Need contributor | TD Hocking, F Khan                                                              | JavaScript       |
+| [[Animated interactive ggplots]]            | 175 or 350 | Potential contributors| TD Hocking, C Sievert | JavaScript       |
 | [[Time-dependent constraints in gfpop]]     |        350 | Need contributor | V Runge, G Romano                                                               | C++              |
 | [[RSQLiteAdmin Visualisation Tools]]        |        350 | Need Contributor | Vijay Barve, Thiloshon Nagarajah, Narayani Barve, Marlon Cobos, Divyansh Chawla | NA               |
 | [[Improving-the-performance-of-multivariate-normal-models-in-dirichletprocess][dirichletprocess improvements]]           |        350 | Need contributor | Dean Markwick, TD Hocking                                                       | ?                |
 | [[StochOptim][StochOptim - stochastic optimization]]    |        350 | Need contributor | John C. Nash, Hans Werner Borchers, Paulo Cortez                                | ?                |
 | [[USCensus 2020 Package and Modernization]] |        350 | Need contributor | Zack Almquist, Neal Fultz, Mike Tzen                                            | ?                |
 | [[Greedy GCCD ]]                            |        350 | Need contributor | TD Hocking, ?                                                                   | NA               |
-| [[RcppDeepState]]                           |        350 | Need contributor | TD Hocking, ?                                                                   | C++              |
-| [[Rperform]]                                |        350 | Need contributor | TD Hocking, ?                                                                   | NA               |
+| [[RcppDeepState]]                           |        350 | Potential contributors| TD Hocking, ?                                                                   | C++              |
+| [[Rperform]]                                |        350 | Potential contributors| TD Hocking, ?                                                                   | NA               |
 | [[Network analysis for input-output tables]] |        350 | Contributor identified | Jun Yan, Panpan Zhang                                  | C++              |
 | [[Track R Translations Status]] | 175 | Need contributor | Ben Ubah, TBA | Javascript|
 | [[Converting past R Journal articles to HTML]] |        350 | Need contributor | Heather Turner, Di Cook                                  |               |
