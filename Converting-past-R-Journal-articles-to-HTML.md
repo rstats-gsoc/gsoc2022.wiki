@@ -45,4 +45,3 @@ contacting the mentors above.
 
 Contributors, please post a link to your test results here.
 - CONTRIBUTOR 1: A Adarsh, [GitHub Profile](https://github.com/adarshgowdaa/), [Test Results.](https://github.com/adarshgowdaa/rjournal_ggplot2)
-- CONTRIBUTOR 2: Aditya W, [GitHub Profile](https://github.com/adityawagh114/), [Test Results.](https://github.com/adityawagh114/R-project)
