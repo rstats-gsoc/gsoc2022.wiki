@@ -82,4 +82,4 @@ Contributors, please post a link to your test results here.
   RESULTS.
 1. Abdussamad Muhammad, https://github.com/abdussamadma
 2. Tejasvi Gupta, [Github Profile](https://github.com/Tejasvigupta), [Test Links](https://github.com/Tejasvigupta/Uscensus2020tests)
-3. Arepalli Yashwanth Reddy, [Github profile](https://github.com/bugslayer-332), [Medium Test](https://github.com/bugslayer-332/MediumTest)
+3. Arepalli Yashwanth Reddy, [Github profile](https://github.com/bugslayer-332), [Medium Test](https://github.com/bugslayer-332/MediumTest), [Easy Test](https://github.com/bugslayer-332/EasyTest) 
