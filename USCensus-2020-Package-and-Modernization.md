@@ -80,6 +80,6 @@ make them specific for your project.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
-1. Abdussamad Muhammad, https://github.com/abdussamadma
+1. Abdussamad Muhammad, https://github.com/abdussamadma, https://github.com/abdussamadma/Age-pyramid- , https://github.com/abdussamadma/Chloropleth-of-Wisconsin 
 2. Tejasvi Gupta, [Github Profile](https://github.com/Tejasvigupta), [Test Links](https://github.com/Tejasvigupta/Uscensus2020tests)
 3. Arepalli Yashwanth Reddy, [Github profile](https://github.com/bugslayer-332), [Medium Test](https://github.com/bugslayer-332/MediumTest), [Easy Test](https://github.com/bugslayer-332/EasyTest) 
