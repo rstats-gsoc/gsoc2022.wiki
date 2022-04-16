@@ -44,4 +44,5 @@ contacting the mentors above.
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
-- CONTRIBUTOR 1: A Adarsh, [GitHub Profile](https://github.com/adarshgowdaa/), [Test Results.](https://github.com/adarshgowdaa/rjournal_ggplot2)
+- CONTRIBUTOR 1: A Adarsh, [GitHub Profile](https://github.com/adarshgowdaa/), [Test Results.](https://github.com/adarshgowdaa/rjournal_ggplot2)  
+- CONTRIBUTOR 2: Abhishek Ulayil, [GitHub Profile](https://github.com/Abhi-1U), [Test Results](https://github.com/Abhi-1U/GSoC_22_R_Converting-past-R-Journal-articles-to-HTML)
