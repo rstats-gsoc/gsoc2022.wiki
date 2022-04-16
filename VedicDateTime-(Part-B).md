@@ -50,5 +50,5 @@ Students, please do one or more of the following tests before contacting the men
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
-- Prajwal Patil, [Github Profile](https://github.com/prajwalkpatil), [Test Results](https://github.com/prajwalkpatil/VedicDateTime-R/blob/main/TestResults/00check.log), [Repository](https://github.com/prajwalkpatil/VedicDateTime-R)
+- Prajwal Kailasnath Patil, [Github Profile](https://github.com/prajwalkpatil), [Test Results](https://github.com/prajwalkpatil/VedicDateTime-R/blob/main/TestResults/00check.log), [Repository](https://github.com/prajwalkpatil/VedicDateTime-R)
 - Akshat Mittal, [GitHub Profile](https://github.com/akshat-max), [Test Results](https://github.com/akshat-max/VedicDateTime)
