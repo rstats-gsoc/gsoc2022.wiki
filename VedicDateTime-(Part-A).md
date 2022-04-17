@@ -51,5 +51,5 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 - Akshat Mittal, [GitHub Profile](https://github.com/akshat-max), [Test Results](https://github.com/akshat-max/VedicDateTime)
-- Ritwick Pal, [GitHub Profile](https://github.com/Ritwick01), [Test Results](https://docs.google.com/document/d/1yuNEcOHkrW-YEgDj3QOZF9-ruEYU8byFtAkm5Og3VyE/edit?usp=sharing)
+- Ritwick Pal, [GitHub Profile](https://github.com/Ritwick01), [Test Results](https://github.com/Ritwick01/GSOCDemo)
 - Saradindu Sengupta, [GitHub Profile](https://github.com/saradindusengupta), [Test Results](https://github.com/saradindusengupta/vedicDateTime-GSoC-2022)
