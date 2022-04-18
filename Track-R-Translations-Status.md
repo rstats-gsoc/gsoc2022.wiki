@@ -32,7 +32,7 @@ This project hopes to build the framework for proper monitoring of the R transla
 
 - EVALUATING MENTOR: Ben Ubah (ubah.ben22@gmail.com) is the primary maintainer of R Community Explorer, an R package author, GCI mentor and has prior GSoC experience. He is also a part of the global organizing committee (Technology) for useR! 2021
 
-- SECOND MENTOR: 
+- SECOND MENTOR: Michael Chirico (michaelchirico4@gmail.com) is a translation expert and author of the [potools](https://cran.rstudio.com/web/packages/potools/index.html) R package
 
 
 ## Tests
