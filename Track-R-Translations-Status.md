@@ -46,5 +46,8 @@ Contributors, please do one or more of the following tests before contacting the
 ## Solutions of tests
 
 Contributors, please post a link to your test results here.
+
+Arepalli Yashwanth Reddy [Github Profile](https://github.com/bugslayer_332/) , [Medium Test] (https://github.com/bugslayer-332/MediumTest_flexdashboard)
+
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
