@@ -70,3 +70,4 @@ Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS.
 - [1] Ajay Chawda, [Github Profile](https://github.com/ajaychawda58), [Test results](https://github.com/ajaychawda58/dirichletprocess_test_task)
+- [2] Sirsha Dey, [Github Profile](https://github.com/airde), [Test results](https://github.com/airde/dirichletprocess_R_GSOC)
