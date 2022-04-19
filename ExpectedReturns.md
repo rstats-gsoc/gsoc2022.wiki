@@ -72,6 +72,7 @@ _Commodities for the Long Run_
 * Read the texts referenced above
 * Get familiar with the [ExpectedReturns project](https://github.com/JustinMShea/ExpectedReturns/tree/master/vignettes).
 * Refactor, document, and unify existing functions, adding new ones as needed.
+* Create factor constructor functions for all papers listed above, ie feature engineering in ML parlance.
 * Check data parsers and port them to functions in the package.
 * Refactor existing vignettes and unify them with the `FactorAnalytics` and `PerformanceAnalytics` R package functions if possible
 * Add Unit tests using the `tinytest` R package, throughout the course of refactoring and testing your work.
