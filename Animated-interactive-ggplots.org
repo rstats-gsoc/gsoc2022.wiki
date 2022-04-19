@@ -153,3 +153,5 @@ Anthony Weidner | [[https://github.com/AnthonyWeidner][GitHub Profile]] | [[http
 Luna Liu | [[https://github.com/Luna0618][GitHub Profile]] | [[https://github.com/Luna0618/Animated-interactive-ggplots][Test and Exercise Results]]
 
 Yufan Fei | [[https://github.com/Faye-yufan][GitHub Profile]] | [[https://github.com/Faye-yufan/animint2_Test][Test and Exercise Results]]
+
+Amol Shah | [[https://github.com/AmolGirishShah][GitHub Profile]] | [[https://github.com/AmolGirishShah/Animated_interactive_ggplots_GSoC_Tasks][Test and Exercise Results]]
