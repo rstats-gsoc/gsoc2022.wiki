@@ -19,7 +19,7 @@ New in 2022: each proposal must indicate number of hours required in the Hours c
 | [[RcppDeepState]]                           |        350 | Potential contributors| TD Hocking, ?                                                                   | C++              |
 | [[Rperform]]                                |        350 | Potential contributors| TD Hocking, ?                                                                   | NA               |
 | [[Network analysis for input-output tables]] |        350 | Potential contributors| Jun Yan, Panpan Zhang                                  | C++              |
-| [[Track R Translations Status]] | 175 | Potential contributors | Ben Ubah, Michael Chirico | Javascript|
+| [[Track R Translations Status]] | 175 or 350 | Potential contributors | Ben Ubah, Michael Chirico | Javascript|
 | [[Converting past R Journal articles to HTML]] |        350 | Need contributor | Heather Turner, Di Cook                                  |               |
 | [[Add basis interpolation methods to tourr package]] |        350 | Need contributor | Ursula Laa, Di Cook                                  |               |
 | [[Create an R code only version of tripack functions]] |        350 | Need contributor | Di Cook, Harriet Mason                                   |               |
