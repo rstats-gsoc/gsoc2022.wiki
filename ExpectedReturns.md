@@ -120,6 +120,7 @@ example.
 
 Students, please post a link to your test results here.
 
+- EXAMPLE STUDENT 1 NAME, LINK TO GITHUB PROFILE (DO NOT POST YOUR RESULTS IN PUBLIC, PLEASE EMAIL MENTORS)
 - Bryan Rodriguez, [bryan506](https://github.com/bryan506) (DO NOT POST YOUR RESULTS IN PUBLIC, PLEASE EMAIL MENTORS)
 
 
