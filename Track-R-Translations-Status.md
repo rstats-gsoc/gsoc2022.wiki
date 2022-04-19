@@ -39,9 +39,9 @@ This project hopes to build the framework for proper monitoring of the R transla
 
 Contributors, please do one or more of the following tests before contacting the mentors above.
 
-- Easy: 
+- Easy: NA
 - Medium: Show evidence of knowledge of flexdashboard (past work done or a basic flexdashboard that is styled using CSS - a sidebar layout)
-- Hard: 
+- Hard: install `potools` R package and provide a simple example of using it.
 
 ## Solutions of tests
 
