@@ -46,10 +46,9 @@ of the tests below.
   grant](https://www.r-consortium.org/projects/awarded-projects/2019-group-2#rcppdeepstate,+a+simple+way+to+fuzz+test+compiled+code+in+r+packages).
 - Randy Lai <randy.cs.lai@gmail.com> is a data scientist and is the
   author of various R packages and R related software.
-- TODO <other.dev@gmail.com> is an expert in machine learning,
-  and has previous GSOC experience with
-  NAME_OF_OPEN_SOURCE_ORGANIZATION in 2015-2016.
-
+- Anirban Chetia <bloodraven166@gmail.com> has domain expertise in GitHub 
+  Actions, R and C++, in addition to previous GSoC experience under the R 
+  project for statistical computing ([2020](https://summerofcode.withgoogle.com/archive/2020/projects/5767451238727680), [2021](https://summerofcode.withgoogle.com/archive/2021/projects/6265212444868608)) and knowledge on DeepState.
 
 ## Tests
 
@@ -75,6 +74,5 @@ contacting the mentors above.
 Contributors, please post a link to your test results here.
 - EXAMPLE CONTRIBUTOR 1 NAME, LINK TO GITHUB PROFILE, LINK TO TEST
   RESULTS. </br>
-
 - Shehab Hosny, [GitHub Profile](https://github.com/Shehab7osny), [Easy Test - Results](https://github.com/Shehab7osny/calculatorRcpp)
 - Fabrizio Sandri,  [GitHub profile](https://github.com/FabrizioSandri),  [Easy-tests](https://github.com/FabrizioSandri/Gsoc-R), [Medium-tests](https://github.com/FabrizioSandri/Gsoc-RcppDeepState-Medium), [Hard-tests](https://github.com/FabrizioSandri/Gsoc-RcppDeepState-Hard)
