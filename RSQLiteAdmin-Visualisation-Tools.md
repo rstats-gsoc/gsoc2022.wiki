@@ -50,3 +50,4 @@ Contributors, please post a link to your test results here.
 - Simran Chaudhary, [Github Profile](https://github.com/67simran), [Test Solutions](https://github.com/67simran/Rgitsimran)
 - Umang Majumder, [Github Profile](https://github.com/ZeroDawn0D), [Test Solutions](https://github.com/ZeroDawn0D/airticket)
 - Qiushi Yan, [Github Profile](https://github.com/qiushiyan), [Test Solutions](https://github.com/qiushiyan/gsoc2022)
+- Oliver Vu, [Github Profile](https://github.com/olivervu25), [Test Solutions](https://github.com/olivervu25/RSQLiteAdmin-Visualisation-Tools-Tests)
