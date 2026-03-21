@@ -53,4 +53,5 @@ Contributors, please post a link to your test results here.
 - Oliver Vu, [Github Profile](https://github.com/olivervu25), [Test Solutions](https://github.com/olivervu25/RSQLiteAdmin-Visualisation-Tools-Tests)
 
 -Likhitha Narayan, [Github Profile](https://github.com/likhithapjb),
--[Test Solutions](https://github.com/likhithapjb/rsqliteadmin-visuslization-tools, [Test Solutions 2](https://github.com/likhithapjb/rsqliteadmin-medium2-golem-shiny)
+ [Test Solutions](https://github.com/likhithapjb/rsqliteadmin-visuslization-tools,
+ [Test Solutions 2](https://github.com/likhithapjb/rsqliteadmin-medium2-golem-shiny)
