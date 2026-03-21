@@ -54,5 +54,4 @@ Contributors, please post a link to your test results here.
 
 -Likhitha Narayan, [Github Profile](https://github.com/likhithapjb), 
 -[Test Solutions](https://github.com/likhithapjb/rsqliteadmin-visuslization-tools)
--Likhitha Narayana [Test Solutions 2] 
--(https://github.com/likhithapjb/rsqliteadmin-medium2-golem-shiny)
+-[Test Solutions 2] (https://github.com/likhithapjb/rsqliteadmin-medium2-golem-shiny)
